@@ -51,6 +51,7 @@ DOTFILES_MAP[".tmux.conf"]="$HOME/.tmux.conf"
 DOTFILES_MAP[".gitconfig"]="$HOME/.gitconfig"
 DOTFILES_MAP["lazygit.yml"]="$HOME/.config/lazygit/config.yml"
 DOTFILES_MAP["scripts"]="$HOME/"
+DOTFILES_MAP["agents.md"]="$HOME/AGENTS.md"
 
 
 is_macos() {

@@ -42,9 +42,6 @@ vim.keymap.set("n", "<Leader>gr", vim.lsp.buf.references, opts)
 vim.keymap.set("n", "<Leader>ga", vim.lsp.buf.code_action, opts)
 vim.keymap.set("n", "<Leader>rs", vim.lsp.buf.rename, opts)
 
-vim.keymap.set("n", "<Leader>dn", vim.diagnostic.goto_next, opts)
-vim.keymap.set("n", "<Leader>dp", vim.diagnostic.goto_prev, opts)
-
 vim.keymap.set('n', '<leader>gn', "<cmd>Gitsigns next_hunk<cr>", { desc = 'Next git hunk changed in file' })
 vim.keymap.set('n', '<leader>gp', "<cmd>Gitsigns prev_hunk<cr>", { desc = 'Previous git hunk changed in file' })
 
@@ -61,7 +58,7 @@ end
 
 vim.keymap.set('n', '<leader>qf', quickfix, opts)
 
-vim.cmd.colorscheme 'monokai'
+vim.cmd.colorscheme 'gruvbox'
 vim.opt.background = 'dark'
 
 vim.lsp.enable({

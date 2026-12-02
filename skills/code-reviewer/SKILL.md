@@ -139,7 +139,7 @@ For each modified file, analyze the changes for:
 
 ### 5. Present Findings to User
 
-Use `AskUserQuestion` to present the findings. Format your review as:
+Use your ask-user tool (`AskUserQuestion` in Claude Code, `question` in OpenCode) to present the findings. Format your review as:
 
 ```markdown
 ## Code Review Summary
